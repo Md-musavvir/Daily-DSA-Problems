@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1679-max-number-of-k-sum-pairs](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1732-find-the-highest-altitude](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/1732-find-the-highest-altitude) |
 | [2079-watering-plants](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/2079-watering-plants) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2574-left-and-right-sum-differences](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/2574-left-and-right-sum-differences) |
 | [2733-neither-minimum-nor-maximum](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/2733-neither-minimum-nor-maximum) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/3432-count-partitions-with-even-sum-difference) |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0881-boats-to-save-people](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0881-boats-to-save-people) |
 | [0948-bag-of-tokens](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0948-bag-of-tokens) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/1679-max-number-of-k-sum-pairs) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 ## Divide and Conquer
 |  |
@@ -147,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2079-watering-plants](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/2079-watering-plants) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Binary Search
 |  |
 | ------- |
