@@ -1,27 +1,27 @@
 class Solution {
     public int bagOfTokensScore(int[] tokens, int power) {
+        int s=0;
         int res=0;
-        int max=0;
-        int p=power;
         int l=0;
         int r=tokens.length-1;
         Arrays.sort(tokens);
         while(l<=r){
-            if(p>=tokens[l]){
-                p-=tokens[l];
-                res++;
+            if(power>=tokens[l]){
+                s++;
+                power-=tokens[l];
                 l++;
-                max=Math.max(res,max);
+                res=Math.max(res,s);
             }
-            else if(res>=1){
-                p+=tokens[r];
-                res--;
+            else if(s>0){
+                power+=tokens[r];
+                s--;
                 r--;
             }
             else{
                 break;
             }
         }
-        return max;
+        return res;
+        
     }
 }
