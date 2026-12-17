@@ -7,6 +7,7 @@ class Solution {
             l+=x;
             
         }
+        res=Math.max(res,l);
         return res;
     }
 }
