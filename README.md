@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0242-valid-anagram) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0496-next-greater-element-i) |
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0242-valid-anagram) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0881-boats-to-save-people](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0881-boats-to-save-people) |
 | [0905-sort-array-by-parity](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0905-sort-array-by-parity) |
@@ -148,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0344-reverse-string) |
 | [1422-maximum-score-after-splitting-a-string](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/1422-maximum-score-after-splitting-a-string) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/2486-append-characters-to-string-to-make-subsequence) |
