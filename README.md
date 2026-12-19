@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0001-two-sum) |
+| [0049-group-anagrams](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0001-two-sum) |
+| [0049-group-anagrams](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0229-majority-element-ii) |
@@ -60,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0217-contains-duplicate) |
@@ -150,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0344-reverse-string) |
 | [1422-maximum-score-after-splitting-a-string](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/1422-maximum-score-after-splitting-a-string) |
