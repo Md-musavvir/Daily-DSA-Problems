@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0001-two-sum) |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0049-group-anagrams](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0169-majority-element) |
@@ -160,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0049-group-anagrams](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0344-reverse-string) |
@@ -177,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0930-binary-subarrays-with-sum](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/1004-max-consecutive-ones-iii) |
 ## Pigeonhole Principle
