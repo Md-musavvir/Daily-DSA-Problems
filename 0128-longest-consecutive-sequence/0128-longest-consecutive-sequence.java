@@ -9,6 +9,7 @@ class Solution {
         }
         int res=1;
         for(int x:nums){
+            map.put(x,true);
             int curr=1;
             int next=x+1;
             while(map.containsKey(next) && map.get(next)==false){
