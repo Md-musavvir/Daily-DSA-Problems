@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0169-majority-element) |
+| [0189-rotate-array](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0238-product-of-array-except-self) |
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0075-sort-colors) |
+| [0189-rotate-array](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0189-rotate-array) |
 | [0344-reverse-string](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0344-reverse-string) |
 | [0881-boats-to-save-people](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0881-boats-to-save-people) |
 | [0905-sort-array-by-parity](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0905-sort-array-by-parity) |
@@ -145,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0189-rotate-array](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0189-rotate-array) |
 | [0523-continuous-subarray-sum](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0523-continuous-subarray-sum) |
 | [0877-stone-game](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0877-stone-game) |
 | [2485-find-the-pivot-integer](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/2485-find-the-pivot-integer) |
