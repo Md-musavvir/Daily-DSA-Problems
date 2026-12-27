@@ -157,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0877-stone-game) |
 | [2485-find-the-pivot-integer](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/2485-find-the-pivot-integer) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/3432-count-partitions-with-even-sum-difference) |
+| [3894-traffic-signal-color](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -178,11 +179,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0438-find-all-anagrams-in-a-string](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/0438-find-all-anagrams-in-a-string) |
 | [1422-maximum-score-after-splitting-a-string](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/1422-maximum-score-after-splitting-a-string) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/2486-append-characters-to-string-to-make-subsequence) |
+| [3894-traffic-signal-color](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
 | [2079-watering-plants](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/2079-watering-plants) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/2149-rearrange-array-elements-by-sign) |
+| [3894-traffic-signal-color](https://github.com/Md-musavvir/Daily-DSA-Problems/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
